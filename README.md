@@ -6,6 +6,7 @@ The system uses **computer vision and a CNN-based deep learning model** to detec
 
 This project focuses on providing a **hands-free, low-cost, and non-invasive mobility solution**.
 
+---
 
 ## System Architecture
 The project is divided into three core components:
@@ -19,6 +20,7 @@ The project is divided into three core components:
 3. **Embedded Motor Control (ESP8266)**  
    Receives commands and controls DC motors using an L298N motor driver.
 
+---
 
 ## Project Folder Structure
 
@@ -40,6 +42,8 @@ Eye-Gaze Controlled Wheelchair/
 │
 └── README.md
 
+---
+
 ## Dataset Description
 The dataset is manually collected and organized into three classes:
 
@@ -49,6 +53,8 @@ The dataset is manually collected and organized into three classes:
 
 Each folder contains eye images corresponding to the gaze direction.  
 This dataset is used to train the CNN model for eye gaze classification.
+
+---
 
 ## Applications
 - Assistive mobility for physically disabled individuals
