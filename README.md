@@ -26,37 +26,21 @@ The project is divided into three core components:
 
 Eye-Gaze Controlled Wheelchair/
 │
-
 ├── model_training/
-
 │ └── train_eye_gaze_model.py
-
 │
-
 ├── live_prediction/
-
 │ └── live_gaze_prediction.py
-
 │
-
 ├── esp8266_code/
-
 │ └── esp8266_motor_control.ino
-
 │
-
 ├── ownDataSet/
-
 │ ├── Centre/
-
 │ ├── Left/
-
 │ └── Right/
-
 │
-
 └── README.md
-
 
 ---
 
